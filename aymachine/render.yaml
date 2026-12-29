@@ -1,0 +1,5 @@
+services:
+  - type: web
+    name: aymachine
+    runtime: static
+    staticPublishPath: .
